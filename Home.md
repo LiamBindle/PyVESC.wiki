@@ -1,1 +1,1 @@
-# PyVESC documentation is hosted on [Read the Docs!](http://pyvesc.readthedocs.io/en/latest/)
+# PyVESC documentation is hosted [here!](http://pyvesc.readthedocs.io/en/latest/)
